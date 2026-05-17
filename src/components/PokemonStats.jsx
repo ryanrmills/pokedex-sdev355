@@ -5,7 +5,7 @@ export default function PokemonStats({ stats }){
       {
         stats.map(stat => (
           <li key={stat.stat.name}>
-            {stat.stat.name}: {stat.base_stat}
+            {stat.stat.name}:
           </li>
         ))
       }

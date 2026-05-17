@@ -11,7 +11,6 @@ export default function PokemonCard(){
 
 
     async function loadPokemonOptions(){
-        const res = await fetch("https://pokeapi.co/api/v2/pokemon?limit=10");
         const data = await res.json();
         const justPokemons = data.results;
         setPokemonOptions(justPokemons);
